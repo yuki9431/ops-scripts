@@ -29,7 +29,7 @@ You have aws-cli installed on your server.
 Change the MODE to "stdout" if you need to debug mode.
 
 ## Author
-[Dillen H. Tomida](https://twitter.com/t0mihir0)
+[Dillen H. Tomida](https://github.com/yuki9431)
 
 ## License
 This software is licensed under the MIT license, see [LICENSE](./LICENSE) for more information.
