@@ -7,8 +7,6 @@ You have OCI CLI installed on your server and setup INSTANCE PRINCIPALS.
 - [INSTANCE PRINCIPALS](https://docs.oracle.com/en-us/iaas/Content/Identity/Tasks/callingservicesfrominstances.htm)
 
 ## How to Use
-[ブログ](https://www.grimoire.tokyo/2022/07/11/post-408/)で詳しく説明してます。
-
 Please write oci_update_lb_ssl.conf.
 
 ```sh
@@ -60,7 +58,7 @@ cat /etc/logrotate.d/oci_update_lb_ssl
 ```
 
 ## Author
-[Dillen H. Tomida](https://twitter.com/t0mihir0)
+[Dillen H. Tomida](https://github.com/yuki9431)
 
 ## License
 This software is licensed under the MIT license, see [LICENSE](./LICENSE) for more information.
