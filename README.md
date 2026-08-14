@@ -35,7 +35,7 @@ $ less aws_ec2_update_template.log
 
 ## Author
 
-[Dillen H. Tomida](https://twitter.com/cafe_yuki)
+[Dillen H. Tomida](https://github.com/yuki9431)
 
 ## License
 
