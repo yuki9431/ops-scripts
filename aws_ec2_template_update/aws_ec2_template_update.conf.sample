@@ -1,0 +1,11 @@
+# script configuration
+
+LOG_FILE=./aws_ec2_update_template.log
+
+# aWS configuration
+
+AWS_ACCOUNT_ID=012345
+ENV=development
+AMI_NAME=${ENV}-web-*"
+TEMPLATE_NAME=${ENV}-web-template"
+REGION=ap-northeast-1
